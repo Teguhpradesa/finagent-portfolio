@@ -66,3 +66,31 @@ The long-term objective is to develop FinAgent into a configurable Finance & Acc
 **Project Status:** Ongoing Development
 
 **Developer:** Finance & Accounting Professional | Chartered Accountant | Licensed Tax Attorney
+
+## Application Screenshots
+
+### 1. Financial Dashboard
+
+![FinAgent Dashboard - Part 1](screenshots/FinAgent%20-%20Dashboard%201.png)
+
+![FinAgent Dashboard - Part 2](screenshots/FinAgent%20-%20Dashboard%202.png)
+
+### 2. Financial Analysis & Management Insights
+
+![Financial Analysis and Management Insights](screenshots/FinAgent%20-%20Analysis%20%26%20Management%20Insight.png)
+
+### 3. Anomaly Detection
+
+![Anomaly Detection](screenshots/FinAgent%20-%20Anomaly%20Detection.png)
+
+### 4. Financial Reconciliation
+
+![Financial Reconciliation](screenshots/FinAgent%20-%20Financial%20Reconciliation.png)
+
+### 5. Financial Statements
+
+![Financial Statements](screenshots/FinAgent%20-%20Financial%20Statements.png)
+
+### 6. Upload & Process
+
+![Upload and Process](screenshots/FinAgent%20-%20Upload%20%26%20Proces.png)
